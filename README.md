@@ -1,6 +1,8 @@
 # Mo-Saik website
 
-Plain HTML, CSS and JavaScript. Nothing to install or build: open `index.html` in a browser.
+Plain HTML, CSS and JavaScript. Nothing to install or build.
+
+Keep the folders `css`, `js`, `fonts` and `images` next to the `.html` files. Without them the pages show as bare text. Unzip first, then open `index.html`; when uploading, upload the folders too.
 
 ## Change the content
 
@@ -30,3 +32,7 @@ Upload the whole folder to any web host, or push it to GitHub and turn on Pages.
 Maple (light wood) is Artist Discovery. Walnut (dark wood) is JazzXChess. Mahogany and honey are for actions. Keeping to this is what makes the two activities easy to tell apart.
 
 Fonts: Gabarito and Instrument Sans (SIL Open Font License), served from `fonts/`.
+
+## Earlier French version
+
+The folders `association/`, `artistes/`, `jazzxchess/`, `agenda/`, `contact/`, `contenu/` and `assets/` belong to the first French version of the site. The English pages do not use them or link to them.

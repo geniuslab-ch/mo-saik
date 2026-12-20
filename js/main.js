@@ -54,7 +54,7 @@ const filterBar = (el, options, onPick) => {
   onPick(options[0][0]);
 };
 
-const gallery = $("#artists");
+const gallery = $("#artist-list");
 if (gallery) filterBar($("#artist-filter"), [["", "All"], ...[...new Set(artists.map(a => a.discipline))].map(d => [d, d])],
   v => { gallery.innerHTML = artists.filter(a => !v || a.discipline === v).map(artistCard).join(""); });
 
