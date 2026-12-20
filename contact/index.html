@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr-CH" data-racine="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact et adhésion | Mo-Saik</title>
+<meta name="description" content="Écrivez à Mo-Saik&nbsp;: artistes, musiciens de jazz, joueurs d’échecs, lieux et bénévoles.">
+<link rel="canonical" href="https://mo-saik.ch/contact/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CH">
+<meta property="og:title" content="Contact et adhésion | Mo-Saik">
+<meta property="og:description" content="Écrivez à Mo-Saik&nbsp;: artistes, musiciens de jazz, joueurs d’échecs, lieux et bénévoles.">
+<meta property="og:url" content="https://mo-saik.ch/contact/">
+<meta property="og:image" content="https://mo-saik.ch/assets/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2B0F33">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <a class="marque" href="../"><img src="../assets/logo.svg" alt="Mo-Saik, accueil" width="144" height="72"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Navigation principale">
+    <ul>
+      <li><a href="../association/">L’association</a></li>
+      <li><a href="../artistes/">Artistes</a></li>
+      <li><a href="../jazzxchess/">JazzXChess</a></li>
+      <li><a href="../agenda/">Agenda</a></li>
+      <li><a href="../contact/" aria-current="page">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="contenu">
+<section class="bandeau sombre-bloc">
+  <div class="texte">
+    <h1>Écrivez-nous</h1>
+    <p class="chapo">Pour présenter votre travail, participer à une soirée JazzXChess ou rejoindre l’association.</p>
+  </div>
+  <div data-motif="bonjour" data-genre="mixte" data-taille="3x3"></div>
+</section>
+
+<section class="section contact">
+  <form id="formulaire">
+    <div class="champ"><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="name" required></div>
+    <div class="champ"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+    <div class="champ"><label for="sujet">Sujet</label>
+      <select id="sujet" name="sujet">
+        <option data-cle="question">Une question</option>
+        <option data-cle="artiste">Je suis artiste et je présente mon travail</option>
+        <option data-cle="jazzxchess">JazzXChess&nbsp;: jouer, accueillir ou collaborer</option>
+        <option data-cle="rejoindre">Rejoindre l’association</option>
+      </select></div>
+    <div class="champ"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+    <button class="bouton" type="submit">Envoyer le message</button>
+    <p class="note" id="note-form">Votre messagerie s’ouvrira avec le message prêt à partir.</p>
+    <p class="retour" id="retour" role="status"></p>
+  </form>
+  <div class="coordonnees">
+    <div data-bloc><h2>E-mail</h2><p data-email></p></div>
+    <div><h2>Lieu</h2><p data-lieu>Lausanne, Suisse</p></div>
+    <div data-bloc><h2>Réseaux</h2><ul class="liens" data-reseaux></ul></div>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div>
+    <img src="../assets/logo.svg" alt="Mo-Saik" width="176" height="88">
+    <p>Association culturelle à but non lucratif.<br><span data-lieu>Lausanne, Suisse</span></p>
+  </div>
+  <ul>
+      <li><a href="../association/">L’association</a></li>
+      <li><a href="../artistes/">Artistes</a></li>
+      <li><a href="../jazzxchess/">JazzXChess</a></li>
+      <li><a href="../agenda/">Agenda</a></li>
+      <li><a href="../contact/">Contact</a></li>
+  </ul>
+  <div>
+    <p style="margin:0 0 .5rem" data-email></p>
+    <ul data-reseaux></ul>
+  </div>
+</footer>
+
+<noscript><p class="section">Les artistes et les dates s’affichent avec JavaScript. Activez-le pour les voir.</p></noscript>
+<script src="../contenu/infos.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>

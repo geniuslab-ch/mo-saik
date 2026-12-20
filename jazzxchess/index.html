@@ -1,83 +1,121 @@
 <!DOCTYPE html>
-<html lang="fr-CH">
+<html lang="fr-CH" data-racine="../">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>JazzXChess, la soirée échecs et jazz live de Mo-Saik</title>
-<meta name="description" content="Jouez aux échecs pendant que des groupes de jazz jouent en live. Une soirée de Mo-Saik, l’association lausannoise qui fait découvrir de nouveaux artistes.">
+<title>JazzXChess, soirée jazz live et échecs | Mo-Saik</title>
+<meta name="description" content="Jouez aux échecs pendant qu’un groupe de jazz joue en live. JazzXChess est la soirée régulière de l’association Mo-Saik.">
 <link rel="canonical" href="https://mo-saik.ch/jazzxchess/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_CH">
-<meta property="og:title" content="JazzXChess">
-<meta property="og:description" content="Une soirée pour jouer aux échecs pendant que des groupes de jazz jouent en live.">
+<meta property="og:title" content="JazzXChess, soirée jazz live et échecs | Mo-Saik">
+<meta property="og:description" content="Jouez aux échecs pendant qu’un groupe de jazz joue en live. JazzXChess est la soirée régulière de l’association Mo-Saik.">
 <meta property="og:url" content="https://mo-saik.ch/jazzxchess/">
-<meta property="og:image" content="https://mo-saik.ch/jazzxchess/partage.png">
+<meta property="og:image" content="https://mo-saik.ch/assets/partage.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F3B61F">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#2B0F33">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
+<a class="saut" href="#contenu">Aller au contenu</a>
 
-<svg hidden aria-hidden="true">
-  <symbol id="p-pion" viewBox="0 0 48 48"><circle cx="24" cy="16" r="8"/><path d="M16 24h16v4h-4c0 5 1 8 5 12H15c4-4 5-7 5-12h-4z"/><path d="M11 40h26v4H11z"/></symbol>
-  <symbol id="p-cavalier" viewBox="0 0 48 48"><path fill-rule="evenodd" d="M15 40h21c1-10 1-15-1-21-2-7-7-11-14-11l-3-4-2 6c-4 3-6 9-9 14l4 5c3 0 6-2 10-3-1 5-7 8-6 14zM19 14.500a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/><path d="M11 40h28v4H11z"/></symbol>
-  <symbol id="p-tour" viewBox="0 0 48 48"><path d="M12 7h6v4h3V7h6v4h3V7h6v11l-4 3 2 19H14l2-19-4-3z"/><path d="M10 40h28v4H10z"/></symbol>
-  <symbol id="p-fou" viewBox="0 0 48 48"><circle cx="24" cy="6" r="3"/><path d="M24 9c3 2 5 4 6.500 6.500l-7 7 2 2 6.800-6.800c.7 2 1 4 .7 6-.3 3-2 5-5 7l3 9.300H17l3-9.300c-3-2-5-4-5-7.700 0-5 4-11 9-14z"/><path d="M11 40h26v4H11z"/></symbol>
-  <symbol id="p-dame" viewBox="0 0 48 48"><circle cx="8" cy="13" r="3"/><circle cx="18" cy="8" r="3"/><circle cx="30" cy="8" r="3"/><circle cx="40" cy="13" r="3"/><path d="M8 14l8 9 2-14 6 12 6-12 2 14 8-9-5 18 1 8H12l1-8z"/><path d="M10 40h28v4H10z"/></symbol>
-  <symbol id="p-roi" viewBox="0 0 48 48"><path d="M22 2h4v4h4v4h-4v6h-4v-6h-4V6h4z"/><path d="M24 18c8-5 17 0 15 8-1 5-5 8-6 14H15c-1-6-5-9-6-14-2-8 7-13 15-8z"/><path d="M10 40h28v4H10z"/></symbol>
-</svg>
+<header class="entete">
+  <a class="marque" href="../"><img src="../assets/logo.svg" alt="Mo-Saik, accueil" width="144" height="72"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Navigation principale">
+    <ul>
+      <li><a href="../association/">L’association</a></li>
+      <li><a href="../artistes/">Artistes</a></li>
+      <li><a href="../jazzxchess/" aria-current="page">JazzXChess</a></li>
+      <li><a href="../agenda/">Agenda</a></li>
+      <li><a href="../contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
 
-<main>
-  <section class="ouverture">
-    <div class="annonce">
-      <h1><span>Jazz</span><span>XChess</span></h1>
-      <p class="chapo">Une soirée pour jouer aux échecs pendant que des groupes de jazz jouent en live.</p>
-      <dl class="infos" id="infos" hidden></dl>
-      <p class="attente" id="attente">La date et le lieu de la prochaine soirée seront annoncés sur cette page.</p>
-      <a class="bouton" id="billets" hidden>Prendre un billet</a>
+<main id="contenu">
+<section class="scene vermillon">
+  <div class="annonce">
+    <h1><span>Jazz</span><span>XChess</span></h1>
+    <p class="chapo">Une soirée pour jouer aux échecs pendant que des groupes de jazz jouent en live.</p>
+    <p class="prochaine" data-prochaine>La prochaine date sera annoncée ici.</p>
+    <a class="bouton" href="#dates">Voir les dates</a>
+  </div>
+  <div class="instrument">
+    <div class="plateau" id="plateau" role="group" aria-label="Échiquier musical. Utilisez les flèches pour vous déplacer, Entrée pour poser ou retirer une pièce."></div>
+    <div class="commandes">
+      <button class="bouton jouer" id="jouer" type="button">Écouter l’échiquier</button>
+      <button class="lien" id="vider" type="button">Vider</button>
+      <p class="aide">Chaque pièce est un instrument, chaque colonne un temps. Choisissez une pièce et posez-la sur une case.</p>
     </div>
+    <div class="pieces" id="pieces" role="radiogroup" aria-label="Pièce à poser"></div>
+  </div>
+</section>
 
-    <div class="instrument">
-      <div class="plateau" id="plateau" role="group" aria-label="Échiquier musical. Utilisez les flèches pour vous déplacer, Entrée pour poser ou retirer une pièce."></div>
-      <div class="commandes">
-        <button class="bouton jouer" id="jouer" type="button">Écouter l’échiquier</button>
-        <button class="lien" id="vider" type="button">Vider</button>
-        <p class="aide">Chaque pièce est un instrument, chaque colonne un temps. Choisissez une pièce et posez-la sur une case.</p>
-      </div>
-      <div class="pieces" id="pieces" role="radiogroup" aria-label="Pièce à poser"></div>
-      <noscript><p class="aide">Activez JavaScript pour jouer avec l’échiquier.</p></noscript>
+<section class="section" aria-labelledby="t-concept">
+  <h2 id="t-concept" style="max-width:17em;margin-bottom:2.5rem">Deux activités dans la même salle, au même moment</h2>
+  <div class="deux face">
+    <div>
+      <h3>À la table</h3>
+      <p>On s’assoit, on place les pièces, on joue. Vous connaissez à peine le déplacement du cavalier ou vous jouez en club&nbsp;: il y a une chaise pour vous.</p>
     </div>
-  </section>
-
-  <section class="soiree" aria-labelledby="t-soiree">
-    <h2 id="t-soiree">Deux façons de passer la soirée, en même temps</h2>
-    <div class="face">
-      <div>
-        <h3>À la table</h3>
-        <p>On s’assoit, on place les pièces, on joue. Vous connaissez à peine le déplacement du cavalier ou vous jouez en club&nbsp;: il y a une chaise pour vous.</p>
-      </div>
-      <div>
-        <h3>Sur scène</h3>
-        <p>Des groupes de jazz jouent en live pendant les parties. Vous pouvez réfléchir à votre prochain coup, ou laisser tomber la partie et écouter.</p>
-      </div>
+    <div>
+      <h3>Sur scène</h3>
+      <p>Un groupe de jazz joue en live pendant les parties. Vous pouvez réfléchir à votre prochain coup, ou laisser tomber la partie et écouter.</p>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="participer" id="participer" aria-labelledby="t-participer" hidden>
-    <h2 id="t-participer">Participer</h2>
-    <p>Vous jouez dans un groupe de jazz, vous animez un club d’échecs ou vous avez une salle&nbsp;? Écrivez-nous.</p>
-    <a class="bouton" id="email"></a>
-  </section>
+<section aria-label="Ambiance" class="photos" data-photos></section>
+
+<section class="section" id="dates" aria-labelledby="t-dates">
+  <h2 id="t-dates" style="margin-bottom:2rem">Prochaines soirées</h2>
+  <ul class="dates" data-evenements="avenir" data-mission="jazzxchess"></ul>
+  <h3 class="sous-titre">Soirées passées</h3>
+  <ul class="dates" data-evenements="passes" data-mission="jazzxchess"></ul>
+</section>
+
+<section class="section vermillon" aria-labelledby="t-venir">
+  <h2 id="t-venir" style="margin-bottom:2.5rem">Venir à une soirée</h2>
+  <div class="deux face">
+    <div>
+      <h3>Pour jouer ou pour écouter</h3>
+      <p>Choisissez une date ci-dessus et réservez votre place avec le lien de billetterie. Venez à deux, en groupe ou seul.</p>
+      <a class="bouton" href="#dates">Choisir une date</a>
+    </div>
+    <div>
+      <h3>Pour participer autrement</h3>
+      <p>Vous jouez dans un groupe de jazz, vous animez un club d’échecs ou vous avez une salle&nbsp;? Écrivez-nous.</p>
+      <a class="bouton" href="../contact/?sujet=jazzxchess">Proposer une collaboration</a>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer>
-  <h2>Mo-Saik</h2>
-  <p>JazzXChess est une soirée de Mo-Saik, association à but non lucratif basée à Lausanne. Nous faisons découvrir de nouveaux artistes.</p>
+<footer class="pied">
+  <div>
+    <img src="../assets/logo.svg" alt="Mo-Saik" width="176" height="88">
+    <p>Association culturelle à but non lucratif.<br><span data-lieu>Lausanne, Suisse</span></p>
+  </div>
+  <ul>
+      <li><a href="../association/">L’association</a></li>
+      <li><a href="../artistes/">Artistes</a></li>
+      <li><a href="../jazzxchess/">JazzXChess</a></li>
+      <li><a href="../agenda/">Agenda</a></li>
+      <li><a href="../contact/">Contact</a></li>
+  </ul>
+  <div>
+    <p style="margin:0 0 .5rem" data-email></p>
+    <ul data-reseaux></ul>
+  </div>
 </footer>
 
-<script src="infos.js"></script>
-<script src="script.js"></script>
+<noscript><p class="section">Les artistes et les dates s’affichent avec JavaScript. Activez-le pour les voir.</p></noscript>
+<script src="../contenu/infos.js"></script>
+<script src="../contenu/evenements.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/jazzxchess.js"></script>
 </body>
 </html>

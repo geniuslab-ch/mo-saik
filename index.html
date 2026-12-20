@@ -1,11 +1,107 @@
 <!DOCTYPE html>
-<html lang="fr-CH">
+<html lang="fr-CH" data-racine="">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mo-Saik</title>
-<!-- Provisoire : renvoie vers JazzXChess tant que Mo-Saik n'a pas sa page d'accueil. -->
-<meta http-equiv="refresh" content="0; url=jazzxchess/">
+<title>Mo-Saik, association culturelle à Lausanne</title>
+<meta name="description" content="Mo-Saik fait découvrir des artistes émergents et organise JazzXChess, des soirées de jazz live et d’échecs.">
+<link rel="canonical" href="https://mo-saik.ch/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CH">
+<meta property="og:title" content="Mo-Saik, association culturelle à Lausanne">
+<meta property="og:description" content="Mo-Saik fait découvrir des artistes émergents et organise JazzXChess, des soirées de jazz live et d’échecs.">
+<meta property="og:url" content="https://mo-saik.ch/">
+<meta property="og:image" content="https://mo-saik.ch/assets/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2B0F33">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
 </head>
-<body><p><a href="jazzxchess/">Voir la soirée JazzXChess</a></p></body>
+<body class="accueil">
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="entete">
+  <a class="marque" href="./"><img src="assets/logo.svg" alt="Mo-Saik, accueil" width="144" height="72"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Navigation principale">
+    <ul>
+      <li><a href="association/">L’association</a></li>
+      <li><a href="artistes/">Artistes</a></li>
+      <li><a href="jazzxchess/">JazzXChess</a></li>
+      <li><a href="agenda/">Agenda</a></li>
+      <li><a href="contact/">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="contenu">
+<section class="ouverture">
+  <h1><img src="assets/logo.svg" alt="Mo-Saik" width="720" height="360"></h1>
+  <div class="presentation">
+    <p class="chapo">Une association culturelle à Lausanne, avec deux missions bien distinctes&nbsp;: faire découvrir des artistes émergents, et organiser les soirées JazzXChess.</p>
+  </div>
+</section>
+
+<div class="missions">
+  <section class="mission rose" aria-labelledby="m-artistes">
+    <div data-motif="decouverte" data-genre="artistes" data-taille="6x2"></div>
+    <div class="texte">
+      <h2 id="m-artistes">Découvrir des artistes</h2>
+      <p class="chapo">Musique, arts visuels, performance&nbsp;: nous donnons de la visibilité à des artistes qui débutent.</p>
+      <a class="bouton" href="artistes/">Voir les artistes</a>
+    </div>
+  </section>
+  <section class="mission vermillon" aria-labelledby="m-jazz">
+    <div data-motif="soiree jazz" data-genre="jazz" data-taille="6x2"></div>
+    <div class="texte">
+      <h2 id="m-jazz">JazzXChess</h2>
+      <p class="chapo">Une soirée régulière où un groupe de jazz joue en live pendant que la salle joue aux échecs.</p>
+      <a class="bouton" href="jazzxchess/">Découvrir la soirée</a>
+    </div>
+  </section>
+</div>
+
+<section class="section" aria-labelledby="t-dates">
+  <div class="tete-section">
+    <h2 id="t-dates">Prochaines dates</h2>
+    <a href="agenda/">Voir tout l’agenda</a>
+  </div>
+  <ul class="dates" data-evenements="avenir" data-max="3"></ul>
+</section>
+
+<section class="section peche" aria-labelledby="t-rejoindre">
+  <div class="deux">
+    <h2 id="t-rejoindre">Artiste, musicien, joueur ou curieux, écrivez-nous</h2>
+    <div>
+      <p class="chapo">Présentez votre travail, proposez un lieu ou donnez un coup de main lors d’un événement.</p>
+      <a class="bouton" href="contact/">Nous écrire</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="pied">
+  <div>
+    <img src="assets/logo.svg" alt="Mo-Saik" width="176" height="88">
+    <p>Association culturelle à but non lucratif.<br><span data-lieu>Lausanne, Suisse</span></p>
+  </div>
+  <ul>
+      <li><a href="association/">L’association</a></li>
+      <li><a href="artistes/">Artistes</a></li>
+      <li><a href="jazzxchess/">JazzXChess</a></li>
+      <li><a href="agenda/">Agenda</a></li>
+      <li><a href="contact/">Contact</a></li>
+  </ul>
+  <div>
+    <p style="margin:0 0 .5rem" data-email></p>
+    <ul data-reseaux></ul>
+  </div>
+</footer>
+
+<noscript><p class="section">Les artistes et les dates s’affichent avec JavaScript. Activez-le pour les voir.</p></noscript>
+<script src="contenu/infos.js"></script>
+<script src="contenu/evenements.js"></script>
+<script src="assets/site.js"></script>
+</body>
 </html>

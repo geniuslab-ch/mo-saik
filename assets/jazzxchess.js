@@ -1,22 +1,6 @@
+/* L'échiquier musical de la page JazzXChess */
 (() => {
   const $ = id => document.getElementById(id);
-
-  /* Infos pratiques (voir infos.js) */
-  const infos = window.INFOS || {};
-  const lignes = [["Date", infos.date], ["Lieu", infos.lieu], ["Entrée", infos.prix]].filter(l => l[1]);
-  for (const [nom, valeur] of lignes) {
-    const dt = document.createElement("dt"), dd = document.createElement("dd");
-    dt.textContent = nom; dd.textContent = valeur;
-    $("infos").append(dt, dd);
-  }
-  $("infos").hidden = !lignes.length;
-  $("attente").hidden = Boolean(infos.date && infos.lieu);
-  if (infos.billetterie) { $("billets").href = infos.billetterie; $("billets").hidden = false; }
-  if (infos.email) {
-    $("email").href = "mailto:" + infos.email;
-    $("email").textContent = "Écrire à " + infos.email;
-    $("participer").hidden = false;
-  }
 
   /* Échiquier */
   const PIECES = {
@@ -30,7 +14,7 @@
     b5: "dame", d6: "dame", e5: "dame", f7: "roi", h6: "roi"
   };
   const COLONNES = "abcdefgh";
-  const dessin = p => `<svg aria-hidden="true"><use href="#p-${p}"/></svg>`;
+  const dessin = p => `<svg aria-hidden="true" viewBox="0 0 48 48">${window.PIECES_SVG[p]}</svg>`;
   const position = { ...DEPART };
   const cases = {};
   let choix = "dame";

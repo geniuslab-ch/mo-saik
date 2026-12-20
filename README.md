@@ -1,13 +1,33 @@
 # Mo-Saik
 
-Site de l'association Mo-Saik. Pages statiques, sans installation ni build.
+Site de l'association Mo-Saik : découverte d'artistes émergents et soirées JazzXChess.
+HTML, CSS et JavaScript simples. Rien à installer, rien à compiler.
 
-- `jazzxchess/` : la page de la soirée JazzXChess.
-- `index.html` : renvoie vers JazzXChess en attendant une page d'accueil.
+## Modifier le contenu
 
-## Mettre à jour la soirée
+| Pour changer | Ouvrir |
+|---|---|
+| E-mail, lieu, réseaux sociaux | `contenu/infos.js` |
+| Les artistes | `contenu/artistes.js` |
+| Les dates et les photos d'ambiance | `contenu/evenements.js` |
+| Les photos | les déposer dans `contenu/photos/` |
+| Les textes d'une page | le fichier `index.html` du dossier de la page |
 
-Tout se passe dans `jazzxchess/infos.js` : date, lieu, prix, lien de billetterie et e-mail de contact. Un champ vide n'est pas affiché.
+Sur GitHub : ouvrez le fichier, cliquez sur le crayon, modifiez, puis « Commit changes ».
+Gardez les guillemets et les virgules en place.
+
+Les artistes et dates marqués `exemple: true` sont inventés. Remplacez-les avant la mise en ligne.
+Photos conseillées : carrées, 1200 pixels de côté, moins de 300 Ko.
+
+## Pages
+
+`index.html` (accueil), `association/`, `artistes/`, `jazzxchess/`, `agenda/`, `contact/`
+
+Le menu et le pied de page sont répétés dans chaque page : un changement de menu se fait dans les six fichiers.
+
+## Formulaire de contact
+
+Par défaut, il ouvre la messagerie du visiteur. Pour recevoir les messages directement, créez un formulaire chez un service comme Formspree et collez son adresse dans `formulaire`, dans `contenu/infos.js`.
 
 ## Voir le site en local
 
@@ -19,4 +39,4 @@ Puis ouvrir http://localhost:8000.
 
 Copier tout le contenu du dépôt à la racine web de l'hébergement.
 
-Polices : Dela Gothic One et Instrument Sans, licence SIL Open Font License 1.1.
+Polices : Gabarito et Instrument Sans, licence SIL Open Font License 1.1 (textes dans `assets/fonts/`).
