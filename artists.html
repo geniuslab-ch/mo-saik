@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Artists | Mo-Saik</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Upcoming artists in music, visual arts and performance, presented by Mo-Saik.">
+<meta name="theme-color" content="#2a170d">
+<meta property="og:title" content="Artists | Mo-Saik">
+<meta property="og:description" content="Upcoming artists in music, visual arts and performance, presented by Mo-Saik.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mo-saik.ch/artists.html">
+<link rel="canonical" href="https://mo-saik.ch/artists.html">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a class="logo" href="index.html"><img src="images/logo.svg" alt="Mo-Saik, home" width="128" height="64"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="artists.html" aria-current="page">Artists</a></li>
+      <li><a href="jazzxchess.html">JazzXChess</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+<section class="band maple">
+  <div class="head">
+    <h1>Artists you should hear, see and meet early</h1>
+    <p class="lead">Upcoming talent in music, visual arts and performance. Follow the links to go straight to their work.</p>
+  </div>
+  <div class="filter" id="artist-filter" role="group" aria-label="Filter artists by discipline" style="margin-bottom:24px"></div>
+  <ul class="mosaic" id="artists" aria-live="polite"></ul>
+  <p class="note" data-sample style="margin-top:20px"></p>
+</section>
+
+<section class="band">
+  <div class="two">
+    <div><h2>Discovery dates</h2><p style="margin-top:16px">Open stages, listening sessions and short exhibitions with the artists in the room.</p></div>
+    <ul data-events="artists"></ul>
+  </div>
+</section>
+
+<section class="band mahogany">
+  <div class="two">
+    <h2>Are you an upcoming artist?</h2>
+    <div><p class="lead">Send us a few lines about you and two or three links to your work. You do not need a label, a gallery or a finished project.</p><p><a class="btn" href="contact.html#artist">Send your work</a></p></div>
+  </div>
+</section>
+</main>
+
+<div class="edge" aria-hidden="true"></div>
+<footer class="band walnut foot">
+  <div class="cols">
+    <div><img src="images/logo.svg" alt="" width="200" height="100" loading="lazy"></div>
+    <ul>
+      <li><a href="artists.html">Artists</a></li>
+      <li><a href="jazzxchess.html">JazzXChess</a></li>
+      <li><a href="events.html">Events</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <ul>
+      <li><a data-email href="contact.html">Contact</a></li>
+      <li><a href="contact.html">Join us</a></li>
+      <li><span data-place>Lausanne, Switzerland</span></li>
+    </ul>
+    <ul data-social></ul>
+  </div>
+  <p class="note">© <span data-year>2026</span> Mo-Saik, non-profit cultural association</p>
+</footer>
+<noscript><p class="band">Artists and dates need JavaScript to appear on this page.</p></noscript>
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

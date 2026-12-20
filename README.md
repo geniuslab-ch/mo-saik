@@ -1,42 +1,32 @@
-# Mo-Saik
+# Mo-Saik website
 
-Site de l'association Mo-Saik : découverte d'artistes émergents et soirées JazzXChess.
-HTML, CSS et JavaScript simples. Rien à installer, rien à compiler.
+Plain HTML, CSS and JavaScript. Nothing to install or build: open `index.html` in a browser.
 
-## Modifier le contenu
+## Change the content
 
-| Pour changer | Ouvrir |
+| What | Where |
 |---|---|
-| E-mail, lieu, réseaux sociaux | `contenu/infos.js` |
-| Les artistes | `contenu/artistes.js` |
-| Les dates et les photos d'ambiance | `contenu/evenements.js` |
-| Les photos | les déposer dans `contenu/photos/` |
-| Les textes d'une page | le fichier `index.html` du dossier de la page |
+| Artists, event dates, JazzXChess photos, email, social links | `js/content.js` |
+| Page texts | the matching `.html` file |
+| Colours and type | top of `css/style.css` |
 
-Sur GitHub : ouvrez le fichier, cliquez sur le crayon, modifiez, puis « Commit changes ».
-Gardez les guillemets et les virgules en place.
+- **Add an artist:** copy a block in `artists`, put a square photo in `images/artists/`, change `photo`.
+- **Add a date:** copy a line in `events`. Past dates move to "Past dates" by themselves.
+- **Remove the "Sample content" line:** set `sampleNote` to `""`.
 
-Les artistes et dates marqués `exemple: true` sont inventés. Remplacez-les avant la mise en ligne.
-Photos conseillées : carrées, 1200 pixels de côté, moins de 300 Ko.
+## Before going live
 
-## Pages
+1. Replace the sample artists, events, schedule and pictures.
+2. Add the committee names in `about.html`.
+3. Check the email address and social links in `js/content.js`.
+4. Connect the contact form: create a form at a service such as Formspree and paste its address in `formEndpoint`. Until then the form opens the visitor's email app.
 
-`index.html` (accueil), `association/`, `artistes/`, `jazzxchess/`, `agenda/`, `contact/`
+## Put it online
 
-Le menu et le pied de page sont répétés dans chaque page : un changement de menu se fait dans les six fichiers.
+Upload the whole folder to any web host, or push it to GitHub and turn on Pages. The site must sit at the root of the domain for the 404 page to work.
 
-## Formulaire de contact
+## Colour rule
 
-Par défaut, il ouvre la messagerie du visiteur. Pour recevoir les messages directement, créez un formulaire chez un service comme Formspree et collez son adresse dans `formulaire`, dans `contenu/infos.js`.
+Maple (light wood) is Artist Discovery. Walnut (dark wood) is JazzXChess. Mahogany and honey are for actions. Keeping to this is what makes the two activities easy to tell apart.
 
-## Voir le site en local
-
-    python3 -m http.server
-
-Puis ouvrir http://localhost:8000.
-
-## Mettre en ligne
-
-Copier tout le contenu du dépôt à la racine web de l'hébergement.
-
-Polices : Gabarito et Instrument Sans, licence SIL Open Font License 1.1 (textes dans `assets/fonts/`).
+Fonts: Gabarito and Instrument Sans (SIL Open Font License), served from `fonts/`.
