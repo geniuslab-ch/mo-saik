@@ -2,115 +2,123 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Mo-Saik</title>
-<meta name="claude:search" content="Website home page of Mo-Saik, a cultural association in Lausanne. It presents two activities side by side, Artist Discovery in light maple and JazzXChess in dark walnut, with next dates, featured artists and links to the other pages. Bold flat illustrations in browns on a mosaic chessboard grid taken from the logo.">
+<title>JazzXChess | Mo-Saik</title>
+<meta name="claude:search" content="One-page website for JazzXChess, evenings of live jazz and chess in Lausanne by the Mo-Saik association. Full-screen blurred chessboard banner with warm lounge lights, the programme, upcoming dates, how to attend and a contact form. Dark walnut and cream colours.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Mo-Saik is a cultural association in Lausanne. It supports upcoming artists and hosts JazzXChess, evenings of live jazz and chess.">
-<meta name="theme-color" content="#2a170d">
-<meta property="og:title" content="Mo-Saik">
-<meta property="og:description" content="Mo-Saik is a cultural association in Lausanne. It supports upcoming artists and hosts JazzXChess, evenings of live jazz and chess.">
+<meta name="description" content="JazzXChess: evenings of live jazz and chess in the same room, in Lausanne. Dates, programme and how to attend.">
+<meta name="theme-color" content="#1a0d07">
+<meta property="og:title" content="JazzXChess">
+<meta property="og:description" content="Live jazz on stage, chess on every table. Evenings in Lausanne by Mo-Saik.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mo-saik.ch/">
+<meta property="og:image" content="https://mo-saik.ch/images/share.jpg">
 <link rel="canonical" href="https://mo-saik.ch/">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/gabarito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
-<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-<header class="top">
-  <a class="logo" href="index.html"><img src="images/logo.svg" alt="Mo-Saik, home" width="128" height="64"></a>
-  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" aria-label="Main">
-    <ul>
-      <li><a href="index.html" aria-current="page">Home</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="artists.html">Artists</a></li>
-      <li><a href="jazzxchess.html">JazzXChess</a></li>
-      <li><a href="events.html">Events</a></li>
-      <li><a href="contact.html">Contact</a></li>
-    </ul>
-  </nav>
+<a class="skip" href="#evening">Skip to content</a>
+
+<header class="hero night">
+  <picture>
+    <source media="(max-width:700px)" srcset="images/banner-small.webp">
+    <img src="images/banner.webp" alt="" width="2160" height="1134" fetchpriority="high">
+  </picture>
+  <div class="top">
+    <a href="#"><img src="images/logo.svg" alt="Mo-Saik" width="136" height="68"></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#evening">The evening</a></li>
+        <li><a href="#dates">Dates</a></li>
+        <li><a href="#attend">Attend</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="title">
+    <h1>JazzXChess</h1>
+    <p class="lead">Live jazz on stage, chess on every table, all in one room</p>
+    <div><a class="btn" href="#contact">Reserve a seat</a><a class="btn quiet" href="#dates">See the dates</a></div>
+  </div>
+  <p class="next" id="next"></p>
 </header>
 
-<main id="main">
-<section class="band intro">
-  <h1>A home for new artists, and for nights of jazz and chess</h1>
-  <p class="lead">Mo-Saik is a cultural association in Lausanne with two separate activities. Pick the one you came for.</p>
-</section>
-
-<div class="doors">
-  <section class="door maple">
-    <div>
-      <h2>Artist Discovery</h2>
-      <p class="lead">We find upcoming artists in music, visual arts and performance, and put their work in front of people.</p>
-      <a class="btn" href="artists.html">Meet the artists</a>
-    </div>
-    <img src="images/scene-artists.svg" alt="Illustration: a singer at a microphone between a painting and a stage curtain" width="1000" height="680">
-  </section>
-  <section class="door walnut">
-    <div>
-      <h2>JazzXChess</h2>
-      <p class="lead">A recurring evening where a jazz band plays while people play chess, in the same room at the same time.</p>
-      <a class="btn" href="jazzxchess.html">See how it works</a>
-    </div>
-    <img src="images/scene-jazzxchess.svg" alt="Illustration: a double bass beside a lamp-lit chess table with two armchairs" width="1000" height="680">
-  </section>
-</div>
-
-<section class="band">
-  <div class="head"><h2>Next dates</h2><a href="events.html">Full calendar</a></div>
-  <div class="two">
-    <div><h3 style="margin-bottom:16px">Artist Discovery</h3><ul data-events="artists" data-max="2"></ul></div>
-    <div><h3 style="margin-bottom:16px">JazzXChess</h3><ul data-events="jazzxchess" data-max="2"></ul></div>
-  </div>
-  <p class="note" data-sample></p>
-</section>
-
-<section class="band maple">
-  <div class="head"><h2>Artists to know now</h2><a href="artists.html">All artists</a></div>
-  <ul class="mosaic" id="featured"></ul>
-</section>
-
-<section class="band walnut">
-  <div class="two">
-    <h2>You can come to JazzXChess for the music and never touch a pawn</h2>
-    <div>
-      <p class="lead">Some guests play all night. Others sit near the band with a drink. The tables and the stage share one room, and you move between them as you like.</p>
-      <p><a class="btn" href="jazzxchess.html#attend">How to attend</a></p>
-    </div>
+<main>
+<section class="split night" id="evening">
+  <figure><img src="images/piano.webp" alt="A wooden chess knight and king standing on piano keys" width="1620" height="1080" loading="lazy"></figure>
+  <div>
+    <h2>The band plays while the room thinks</h2>
+    <p class="lead">Jazz and chess both live on timing, nerve and surprise. JazzXChess puts them side by side for a whole evening.</p>
+    <p>The music is not a soundtrack and the chess is not a show. Players hear the band between moves, and the band plays to a room that is concentrating. You can follow one, the other, or drift between them.</p>
   </div>
 </section>
 
-<section class="band mahogany">
+<section class="split flip">
+  <figure><img src="images/board.webp" alt="A chessboard seen from above in warm lamplight" width="1350" height="1080" loading="lazy"></figure>
+  <div>
+    <h2>How an evening runs</h2>
+    <ol class="steps">
+      <li><time>19:00</time><div><h3>Doors open</h3><p>Find a table, a drink and, if you want one, an opponent.</p></div></li>
+      <li><time>19:30</time><div><h3>First set</h3><p>The band starts and casual games begin.</p></div></li>
+      <li><time>20:30</time><div><h3>Break</h3><p>Swap opponents, or learn the moves at the beginners' table.</p></div></li>
+      <li><time>21:00</time><div><h3>Second set</h3><p>Longer tunes, longer games.</p></div></li>
+      <li><time>22:30</time><div><h3>Last game</h3><p>The boards close when the last king falls.</p></div></li>
+    </ol>
+    <p class="note" data-sample></p>
+  </div>
+</section>
+
+<section class="band night" id="dates">
+  <div class="head"><h2>Upcoming evenings</h2><p class="note" data-sample></p></div>
+  <ul class="dates" id="upcoming"></ul>
+  <div class="past" hidden><h2>Past evenings</h2><ul class="dates" id="past"></ul></div>
+</section>
+
+<section class="split" id="attend">
+  <figure><img src="images/knight.webp" alt="A dark wooden knight with lounge lights out of focus behind it" width="960" height="1200" loading="lazy"></figure>
+  <div>
+    <h2>Come to play, or just to listen</h2>
+    <dl class="facts">
+      <div><dt>Reserve</dt><dd>Seats are limited by the number of tables. Write to us with the date and how many you are.</dd></div>
+      <div><dt>If you play</dt><dd>Boards, pieces and clocks are there. All levels are welcome and games are friendly, unless a tournament is announced.</dd></div>
+      <div><dt>If you don't</dt><dd>Sit near the stage, with no board on the table, and enjoy the band.</dd></div>
+      <div><dt>Price and place</dt><dd>Both are confirmed with each date. Tell us in advance about any access needs.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band" id="contact" style="--bg:var(--maple)">
   <div class="two">
-    <h2>Make art, play, or lend a hand</h2>
-    <div><p class="lead">Artists, musicians, chess players, venues and volunteers are all welcome to write to us.</p><p><a class="btn" href="contact.html">Write to us</a></p></div>
+    <div>
+      <h2>Reserve a seat or write to us</h2>
+      <p class="lead" style="margin-top:22px">Bands, venues and chess clubs are welcome too. Tell us what you have in mind for a future evening.</p>
+      <dl class="details">
+        <dt>Email</dt><dd><a data-email href="mailto:contact@mo-saik.ch">contact@mo-saik.ch</a></dd>
+        <dt>Where</dt><dd data-place>Lausanne, Switzerland</dd>
+        <div id="follow"><dt>Follow us</dt><dd><ul id="social"></ul></dd></div>
+      </dl>
+    </div>
+    <form id="contact-form" novalidate>
+      <div><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="f-name-error"><p class="error" id="f-name-error" hidden></p></div>
+      <div><label for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="f-email-error"><p class="error" id="f-email-error" hidden></p></div>
+      <div><label for="f-date">Date or subject</label><select id="f-date" name="about" required aria-describedby="f-date-error"></select><p class="error" id="f-date-error" hidden></p></div>
+      <div><label for="f-message">Message</label><textarea id="f-message" name="message" required aria-describedby="f-message-error"></textarea><p class="error" id="f-message-error" hidden></p></div>
+      <div class="trap" aria-hidden="true"><label for="f-gotcha">Leave empty</label><input id="f-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+      <button class="btn" type="submit">Send message</button>
+      <p class="status" id="form-status" role="status" style="background:var(--cream)" hidden></p>
+      <p class="note">We only use your details to answer you.</p>
+    </form>
   </div>
 </section>
 </main>
 
 <div class="edge" aria-hidden="true"></div>
-<footer class="band walnut foot">
-  <div class="cols">
-    <div><img src="images/logo.svg" alt="" width="200" height="100" loading="lazy"></div>
-    <ul>
-      <li><a href="artists.html">Artists</a></li>
-      <li><a href="jazzxchess.html">JazzXChess</a></li>
-      <li><a href="events.html">Events</a></li>
-      <li><a href="about.html">About</a></li>
-    </ul>
-    <ul>
-      <li><a data-email href="contact.html">Contact</a></li>
-      <li><a href="contact.html">Join us</a></li>
-      <li><span data-place>Lausanne, Switzerland</span></li>
-    </ul>
-    <ul data-social></ul>
-  </div>
-  <p class="note">© <span data-year>2026</span> Mo-Saik, non-profit cultural association</p>
+<footer class="band night foot">
+  <img src="images/logo.svg" alt="Mo-Saik" width="180" height="90" loading="lazy">
+  <p>JazzXChess is organised by Mo-Saik, a non-profit cultural association in Lausanne.</p>
+  <p class="note">© <span id="year">2026</span> Mo-Saik. Images made with the chess set <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ABeautifulGame">A Beautiful Game</a> by Moeen and Mujtaba Sayed, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, recoloured.</p>
 </footer>
-<noscript><p class="band">Artists and dates need JavaScript to appear on this page.</p></noscript>
+<noscript><p class="band">Dates need JavaScript to appear on this page.</p></noscript>
 <script src="js/content.js"></script>
 <script src="js/main.js"></script>
 </body>

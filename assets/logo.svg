@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="Mo-Saik">
-<path fill="#2B0F33" d="M0 0h720v360H0z"/>
-<path fill="#F7B6DE" d="M180 0h180v180H180zM0 180h180v180H0zM360 180h180v180H360z"/>
-<path fill="#FF5233" d="M540 0h180v180H540z"/>
-<path fill="#F7B6DE" d="M29 151V29h30l31 43 30-43h31v122h-37V91l-24 33-24-33v60zM389 70h122v40H389zM569 209h39v41l34-41h49l-50 59 50 63h-48l-35-43v43h-39z"/>
-<path fill="#F7B6DE" fill-rule="evenodd" d="M209 331v-61a61 61 0 0 1 122 0v61h-40v-25h-43v25zM252 273v-9a18 18 0 0 1 36 0v9z"/>
-<path fill="#2B0F33" fill-rule="evenodd" d="M270 29a61 61 0 1 1 0 122 61 61 0 0 1 0-122zm0 39.500a21.500 21.500 0 1 0 0 43 21.500 21.500 0 0 0 0-43z"/>
-<path fill="#2B0F33" d="M151 209v34H76q-3 5 0 10h32a39 39 0 0 1 0 78H29v-34h75q4-5 0-10H72a39 39 0 0 1 0-78zM430 209h40v122h-40zM605 33l79-11v97a23.500 23.500 0 1 1-18-23V61l-43 6v66a23.500 23.500 0 1 1-18-23z"/>
-</svg>
