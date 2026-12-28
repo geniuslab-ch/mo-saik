@@ -15,6 +15,7 @@
   .event-details dt { font-weight: 600; color: var(--maple); }
   .form-wrap { max-width: 560px; margin: 0 auto; }
   .price-note { background: var(--maple); color: var(--walnut); padding: 16px 20px; margin: 24px 0; font-weight: 600; text-align: center; }
+  .reservation-info { background: var(--maple); color: var(--walnut); padding: 16px; margin: 16px 0; text-align: center; font-weight: 600; }
 </style>
 </head>
 <body>
@@ -62,9 +63,10 @@
         <div><label for="email">Email</label><input id="email" name="email" type="email" required></div>
         <div><label for="people">Nombre de personnes (15 CHF / pers.)</label><input id="people" name="people" type="number" min="1" max="8" value="1" required></div>
         <div><label for="notes">Remarques (optionnel)</label><textarea id="notes" name="notes" placeholder="Allergies, besoin d’accès, etc."></textarea></div>
+        <div class="reservation-info" id="res-number" style="display:none"></div>
         <button class="btn" type="submit">Réserver</button>
         <p class="status" id="form-status" role="status" hidden></p>
-        <p class="note">Une confirmation vous sera envoyée. Paiement de l’entrée (15 CHF) sur place.</p>
+        <p class="note">Après avoir cliqué sur Réserver, votre application email s’ouvrira. Joignez la capture d’écran du paiement Twint (ou autre) avant d’envoyer le mail. Nous vous renverrons ensuite le code de référence de vos billets.</p>
       </form>
     </div>
   </section>
@@ -79,15 +81,31 @@
 <script>
 const form = document.getElementById('blitz-form');
 const status = document.getElementById('form-status');
+const resNumberEl = document.getElementById('res-number');
+
+function generateReservationNumber() {
+  const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+  let code = 'JXC-31JAN-';
+  for (let i = 0; i < 5; i++) {
+    code += chars.charAt(Math.floor(Math.random() * chars.length));
+  }
+  return code;
+}
+
 form.onsubmit = async e => {
   e.preventDefault();
   const data = new FormData(form);
   const name = data.get('name'), email = data.get('email'), people = data.get('people'), notes = data.get('notes') || '';
   const total = people * 15;
-  const subject = encodeURIComponent('Réservation JazzXChess Blitz 31 janvier – ' + people + ' pers. (' + total + ' CHF)');
-  const body = encodeURIComponent(`Nom: ${name}\nEmail: ${email}\nPersonnes: ${people}\nTotal: ${total} CHF\nRemarques: ${notes}\n\n---\nRéservation JazzXChess Blitz – 31 janvier à Taco’s Bar`);
+  const resNumber = generateReservationNumber();
+
+  resNumberEl.textContent = 'Votre numéro de réservation : ' + resNumber;
+  resNumberEl.style.display = 'block';
+
+  const subject = encodeURIComponent('Réservation ' + resNumber + ' – JazzXChess Blitz 31 janvier (' + total + ' CHF)');
+  const body = encodeURIComponent(`Numéro de réservation : ${resNumber}\nNom: ${name}\nEmail: ${email}\nPersonnes: ${people}\nTotal: ${total} CHF\nRemarques: ${notes}\n\n---\nRéservation JazzXChess Blitz – 31 janvier à Taco’s Bar\nMerci de joindre la capture d’écran du paiement.`);
   location.href = `mailto:hello@mo-saik.ch?subject=${subject}&body=${body}`;
-  status.textContent = 'Votre application email devrait s\'ouvrir vers hello@mo-saik.ch. Sinon, écrivez directement à cette adresse.';
+  status.textContent = 'Votre application email devrait s\'ouvrir. N\'oubliez pas de joindre la capture du paiement avant d\'envoyer.';
   status.hidden = false;
 };
 </script>
