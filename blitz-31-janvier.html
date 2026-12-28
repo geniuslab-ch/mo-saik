@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Réservation – JazzXChess Blitz 31 janvier | Mo-Saik</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Pré-réservation JazzXChess Blitz 10 min au Taco’s Bar, Le Flon – 31 janvier. Entrée 15 CHF.">
+<meta name="description" content="Pré-réservation JazzXChess Blitz 10 min au Taco’s Bar, Le Flon – 31 janvier. 15 CHF = entrée + une boisson.">
 <meta name="theme-color" content="#1a0d07">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
@@ -16,6 +16,8 @@
   .form-wrap { max-width: 560px; margin: 0 auto; }
   .price-note { background: var(--maple); color: var(--walnut); padding: 16px 20px; margin: 24px 0; font-weight: 600; text-align: center; }
   .reservation-info { background: var(--maple); color: var(--walnut); padding: 16px; margin: 16px 0; text-align: center; font-weight: 600; }
+  .twint-info { background: var(--walnut); color: var(--cream); padding: 24px; margin-top: 32px; text-align: center; }
+  .twint-info strong { font-size: 1.8rem; color: var(--maple); }
 </style>
 </head>
 <body>
@@ -34,7 +36,7 @@
   <section class="event-hero night">
     <h1>JazzXChess<br>Blitz 10 min</h1>
     <p class="lead">Dimanche 31 janvier · Taco’s Bar · Le Flon</p>
-    <p>14h00 – 00h00 · Entrée 15 CHF</p>
+    <p>14h00 – 00h00 · 15 CHF = entrée + une boisson</p>
   </section>
 
   <section class="band">
@@ -47,11 +49,11 @@
         <dt>Capacité</dt>
         <dd>60 tables · 120 places assises. Réservation recommandée.</dd>
         <dt>Boissons</dt>
-        <dd>Softs, bières et vins disponibles avec coupons sur place.</dd>
+        <dd>Une boisson incluse (soft, bière ou vin). Autres boissons avec coupons sur place.</dd>
         <dt>Prix</dt>
         <dd>1ère place : Trophée + 100 CHF<br>2ème place : 50 CHF</dd>
       </dl>
-      <div class="price-note">Entrée : 15 CHF par personne<br>Pré-réservation recommandée</div>
+      <div class="price-note">15 CHF = une entrée + une boisson<br>(soft, bière ou vin inclus)</div>
     </div>
   </section>
 
@@ -68,6 +70,12 @@
         <p class="status" id="form-status" role="status" hidden></p>
         <p class="note">Après avoir cliqué sur Réserver, votre application email s’ouvrira. Joignez la capture d’écran du paiement Twint (ou autre) avant d’envoyer le mail. Nous vous renverrons ensuite le code de référence de vos billets.</p>
       </form>
+
+      <div class="twint-info">
+        <p>Paiement par Twint</p>
+        <p><strong>078 637 25 53</strong></p>
+        <p class="note">Mentionnez votre numéro de réservation dans le commentaire.</p>
+      </div>
     </div>
   </section>
 </main>
@@ -103,7 +111,7 @@ form.onsubmit = async e => {
   resNumberEl.style.display = 'block';
 
   const subject = encodeURIComponent('Réservation ' + resNumber + ' – JazzXChess Blitz 31 janvier (' + total + ' CHF)');
-  const body = encodeURIComponent(`Numéro de réservation : ${resNumber}\nNom: ${name}\nEmail: ${email}\nPersonnes: ${people}\nTotal: ${total} CHF\nRemarques: ${notes}\n\n---\nRéservation JazzXChess Blitz – 31 janvier à Taco’s Bar\nMerci de joindre la capture d’écran du paiement.`);
+  const body = encodeURIComponent(`Numéro de réservation : ${resNumber}\nNom: ${name}\nEmail: ${email}\nPersonnes: ${people}\nTotal: ${total} CHF\nRemarques: ${notes}\n\n---\nRéservation JazzXChess Blitz – 31 janvier à Taco’s Bar\n15 CHF = entrée + une boisson (soft, bière ou vin)\nMerci de joindre la capture d’écran du paiement Twint (078 637 25 53).`);
   location.href = `mailto:hello@mo-saik.ch?subject=${subject}&body=${body}`;
   status.textContent = 'Votre application email devrait s\'ouvrir. N\'oubliez pas de joindre la capture du paiement avant d\'envoyer.';
   status.hidden = false;
