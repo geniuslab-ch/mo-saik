@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Réservation – JazzXChess Blitz 10 min | 15 CHF | Mo-Saik</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pré-réservation pour JazzXChess Blitz 10 minutes au Taco’s Bar, Le Flon – 31 janvier. Entrée 15 CHF.">
+<meta name="theme-color" content="#1a0d07">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<style>
+  .event-hero { background: var(--walnut); color: var(--cream); padding: clamp(48px,8vw,120px) var(--gutter); text-align: center; }
+  .event-hero h1 { font-size: clamp(2.8rem,8vw,6.5rem); margin-bottom: 16px; }
+  .event-details { display: grid; gap: 24px; margin: 40px 0; text-align: left; max-width: 640px; margin-inline: auto; }
+  .event-details dt { font-weight: 600; color: var(--maple); }
+  .form-wrap { max-width: 560px; margin: 0 auto; }
+  .price-note { background: var(--maple); color: var(--walnut); padding: 16px 20px; margin: 24px 0; font-weight: 600; text-align: center; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top" style="background:var(--walnut);color:var(--cream);">
+  <a href="/"><img src="images/logo.svg" alt="Mo-Saik" width="136" height="68"></a>
+  <nav><ul><li><a href="/">Accueil</a></li><li><a href="#reserve">Réserver</a></li></ul></nav>
+</header>
+
+<main id="main">
+  <section class="event-hero night">
+    <h1>JazzXChess<br>Blitz 10 min</h1>
+    <p class="lead">Dimanche 31 janvier · Taco’s Bar · Le Flon</p>
+    <p>14h00 – 00h00 · Entrée 15 CHF</p>
+  </section>
+
+  <section class="band">
+    <div class="event-details">
+      <dl>
+        <dt>Lieu</dt>
+        <dd>Taco’s Bar · Rue du Port-Franc 6 · 1003 Lausanne (Le Flon)</dd>
+        <dt>Format</dt>
+        <dd>Soirée JazzXChess avec parties et tournoi Blitz 10 minutes. Jazz live sur scène, échecs sur les tables.</dd>
+        <dt>Capacité</dt>
+        <dd>60 tables · 120 places assises. Réservation recommandée.</dd>
+        <dt>Boissons</dt>
+        <dd>Softs, bières et vins disponibles avec coupons sur place.</dd>
+      </dl>
+      <div class="price-note">Entrée : 15 CHF par personne<br>Pré-réservation recommandée</div>
+    </div>
+  </section>
+
+  <section class="band" id="reserve" style="--bg:var(--paper)">
+    <h2 style="text-align:center;margin-bottom:32px">Pré-réservation</h2>
+    <div class="form-wrap">
+      <form id="blitz-form" novalidate>
+        <div><label for="name">Nom</label><input id="name" name="name" required></div>
+        <div><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+        <div><label for="people">Nombre de personnes (15 CHF / pers.)</label><input id="people" name="people" type="number" min="1" max="8" value="1" required></div>
+        <div><label for="notes">Remarques (optionnel)</label><textarea id="notes" name="notes" placeholder="Allergies, besoin d’accès, etc."></textarea></div>
+        <button class="btn" type="submit">Réserver ma place</button>
+        <p class="status" id="form-status" role="status" hidden></p>
+        <p class="note">Nous vous confirmerons par email. Paiement de l’entrée (15 CHF) sur place ou selon instructions.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="band night foot">
+  <img src="images/logo.svg" alt="Mo-Saik" width="180" height="90">
+  <p>JazzXChess · Mo-Saik · Lausanne</p>
+  <p class="note">© 2026 Mo-Saik</p>
+</footer>
+
+<script>
+const form = document.getElementById('blitz-form');
+const status = document.getElementById('form-status');
+form.onsubmit = async e => {
+  e.preventDefault();
+  const data = new FormData(form);
+  const name = data.get('name'), email = data.get('email'), people = data.get('people'), notes = data.get('notes') || '';
+  const total = people * 15;
+  const subject = encodeURIComponent('Réservation JazzXChess Blitz 31 janvier – ' + people + ' pers. (' + total + ' CHF)');
+  const body = encodeURIComponent(`Nom: ${name}\nEmail: ${email}\nPersonnes: ${people}\nTotal: ${total} CHF\nRemarques: ${notes}\n\n---\nRéservation JazzXChess Blitz – 31 janvier à Taco’s Bar`);
+  location.href = `mailto:contact@mo-saik.ch?subject=${subject}&body=${body}`;
+  status.textContent = 'Votre application email devrait s\'ouvrir. Sinon, écrivez à contact@mo-saik.ch';
+  status.hidden = false;
+};
+</script>
+</body>
+</html>
