@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mo-saik.ch/sitemap.xml

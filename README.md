@@ -1,42 +1,22 @@
-# Mo-Saik
+# JazzXChess, by Mo-Saik
 
-Site de l'association Mo-Saik : découverte d'artistes émergents et soirées JazzXChess.
-HTML, CSS et JavaScript simples. Rien à installer, rien à compiler.
+One-page website. Plain HTML, CSS and JavaScript, nothing to install.
 
-## Modifier le contenu
-
-| Pour changer | Ouvrir |
+| To change | Open |
 |---|---|
-| E-mail, lieu, réseaux sociaux | `contenu/infos.js` |
-| Les artistes | `contenu/artistes.js` |
-| Les dates et les photos d'ambiance | `contenu/evenements.js` |
-| Les photos | les déposer dans `contenu/photos/` |
-| Les textes d'une page | le fichier `index.html` du dossier de la page |
+| Dates, email, social links, contact form address | `js/content.js` |
+| Texts and programme | `index.html` |
+| Colours and type | top of `css/style.css` |
+| Pictures | replace the files in `images/`, keeping the same names |
 
-Sur GitHub : ouvrez le fichier, cliquez sur le crayon, modifiez, puis « Commit changes ».
-Gardez les guillemets et les virgules en place.
+On GitHub: open the file, click the pencil, edit, then "Commit changes". The site updates after about a minute. Keep the folders as they are.
 
-Les artistes et dates marqués `exemple: true` sont inventés. Remplacez-les avant la mise en ligne.
-Photos conseillées : carrées, 1200 pixels de côté, moins de 300 Ko.
+When the dates and programme are real, set `sampleNote` to `""` in `js/content.js`.
 
-## Pages
+## Pictures
 
-`index.html` (accueil), `association/`, `artistes/`, `jazzxchess/`, `agenda/`, `contact/`
+The chess pictures are 3D renders made for this site, not photographs. The chess set is [A Beautiful Game](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ABeautifulGame) by Moeen and Mujtaba Sayed, CC BY 4.0, recoloured. Keep the credit in the footer while you use them.
 
-Le menu et le pied de page sont répétés dans chaque page : un changement de menu se fait dans les six fichiers.
+Fonts: Josefin Sans and Instrument Sans (SIL Open Font License).
 
-## Formulaire de contact
-
-Par défaut, il ouvre la messagerie du visiteur. Pour recevoir les messages directement, créez un formulaire chez un service comme Formspree et collez son adresse dans `formulaire`, dans `contenu/infos.js`.
-
-## Voir le site en local
-
-    python3 -m http.server
-
-Puis ouvrir http://localhost:8000.
-
-## Mettre en ligne
-
-Copier tout le contenu du dépôt à la racine web de l'hébergement.
-
-Polices : Gabarito et Instrument Sans, licence SIL Open Font License 1.1 (textes dans `assets/fonts/`).
+Earlier versions (the six-page site, and the first French site on the `main` branch) are in the Git history.
